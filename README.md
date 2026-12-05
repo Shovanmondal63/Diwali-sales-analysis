@@ -102,6 +102,7 @@ For exact rankings and figures, run the notebook or script against the included 
 
 ```text
 Diwali-sales-analysis/
+├── Diwali_Sales_Data_Project/    # All output plots
 ├── dataset/                      # Dataset CSV
 ├── Main.ipynb                    # Exploratory analysis notebook
 ├── LICENSE
